@@ -1,0 +1,61 @@
+{
+    "name": "smmahfujurrahman/projectplangenerator",
+    "description": "A lightweight Laravel package for project planning with localStorage - no database required. Professional PDF import/export for seamless project syncing.",
+    "type": "library",
+    "keywords": [
+        "laravel",
+        "project-planner",
+        "project-management",
+        "task-management",
+        "project-tracking",
+        "localstorage",
+        "no-database",
+        "pdf-export",
+        "pdf-import",
+        "tcpdf"
+    ],
+    "homepage": "https://github.com/MahfujuRahman/projectplangenerator",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "SM Mahfujur Rahman",
+            "email": "mahfujurrahman@example.com",
+            "homepage": "https://github.com/MahfujuRahman",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/MahfujuRahman/projectplangenerator/issues",
+        "source": "https://github.com/MahfujuRahman/projectplangenerator"
+    },
+    "require": {
+        "php": "^8.1|^8.2|^8.3",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "illuminate/routing": "^10.0|^11.0|^12.0",
+        "illuminate/http": "^10.0|^11.0|^12.0",
+        "tecnickcom/tcpdf": "^6.10"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0",
+        "phpunit/phpunit": "^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "SMMahfujurRahman\\ProjectPlanGenerator\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SMMahfujurRahman\\ProjectPlanGenerator\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "SMMahfujurRahman\\ProjectPlanGenerator\\ProjectPlanGeneratorServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

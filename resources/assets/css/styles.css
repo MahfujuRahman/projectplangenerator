@@ -1,0 +1,278 @@
+:root {
+  --background: oklch(0.98 0 0);
+  --foreground: oklch(0.15 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.15 0 0);
+  --primary: oklch(0.42 0.15 220);
+  --primary-foreground: oklch(1 0 0);
+  --border: oklch(0.92 0 0);
+  --ring: oklch(0.42 0.15 220);
+}
+
+.dark {
+  --background: oklch(0.12 0 0);
+  --foreground: oklch(0.95 0 0);
+  --card: oklch(0.16 0 0);
+  --card-foreground: oklch(0.95 0 0);
+  --primary: oklch(0.65 0.15 220);
+  --primary-foreground: oklch(0.12 0 0);
+  --border: oklch(0.25 0 0);
+  --ring: oklch(0.65 0.15 220);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.card {
+  background: rgba(30, 41, 59, 0.5);
+  border: 1px solid rgb(51, 65, 85);
+  border-radius: 0.75rem;
+  backdrop-filter: blur(10px);
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btn-primary {
+  background: rgb(37, 99, 235);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: rgb(29, 78, 216);
+}
+
+.btn-secondary {
+  background: rgba(148, 163, 184, 0.1);
+  color: rgb(148, 163, 184);
+  border: 1px solid rgb(71, 85, 105);
+}
+
+.btn-secondary:hover {
+  background: rgba(148, 163, 184, 0.2);
+}
+
+.btn-success {
+  background: rgb(16, 185, 129);
+  color: white;
+}
+
+.btn-success:hover {
+  background: rgb(5, 150, 105);
+}
+
+.btn-danger {
+  background: rgb(239, 68, 68);
+  color: white;
+}
+
+.btn-danger:hover {
+  background: rgb(220, 38, 38);
+}
+
+.btn-sm {
+  padding: 0.375rem 0.75rem;
+  font-size: 0.875rem;
+}
+
+.progress-bar {
+  height: 0.375rem;
+  background: rgb(71, 85, 105);
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: rgb(59, 130, 246);
+  border-radius: 9999px;
+  transition: width 0.3s ease;
+}
+
+.input-field {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid rgb(71, 85, 105);
+  background: rgb(15, 23, 42);
+  color: white;
+  font-size: 0.875rem;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: rgb(59, 130, 246);
+}
+
+.input-field::placeholder {
+  color: rgb(100, 116, 139);
+}
+
+.select-field {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid rgb(71, 85, 105);
+  background: rgb(15, 23, 42);
+  color: white;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.select-field:focus {
+  outline: none;
+  border-color: rgb(59, 130, 246);
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.rotate-90 {
+  transform: rotate(-90deg);
+}
+
+.transition-transform {
+  transition: transform 0.2s;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  border: 1px solid;
+}
+
+.status-active {
+  background: rgba(59, 130, 246, 0.1);
+  color: rgb(96, 165, 250);
+  border-color: rgb(59, 130, 246);
+}
+
+.status-completed {
+  background: rgba(16, 185, 129, 0.1);
+  color: rgb(52, 211, 153);
+  border-color: rgb(16, 185, 129);
+}
+
+.status-planning {
+  background: rgba(245, 158, 11, 0.1);
+  color: rgb(251, 191, 36);
+  border-color: rgb(245, 158, 11);
+}
+
+.status-pending {
+  background: rgba(168, 85, 247, 0.1);
+  color: rgb(192, 132, 252);
+  border-color: rgb(168, 85, 247);
+}
+
+.status-in-progress {
+  background: rgba(59, 130, 246, 0.1);
+  color: rgb(96, 165, 250);
+  border-color: rgb(59, 130, 246);
+}
+
+.status-on-hold {
+  background: rgba(239, 68, 68, 0.1);
+  color: rgb(248, 113, 113);
+  border-color: rgb(239, 68, 68);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgb(30, 41, 59);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(71, 85, 105);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(100, 116, 139);
+}
+
+.file-upload-area {
+  border: 2px dashed rgb(71, 85, 105);
+  border-radius: 0.5rem;
+  padding: 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.file-upload-area:hover {
+  border-color: rgb(59, 130, 246);
+  background: rgba(59, 130, 246, 0.05);
+}
+
+.file-upload-area.drag-over {
+  border-color: rgb(16, 185, 129);
+  background: rgba(16, 185, 129, 0.1);
+}
+
+/* SweetAlert2 Dark Theme Customization */
+.swal2-popup.swal-dark-popup {
+  background: #1e293b !important;
+  border: 1px solid rgb(51, 65, 85);
+}
+
+.swal2-title {
+  color: #f1f5f9 !important;
+  font-weight: 600;
+}
+
+.swal2-html-container {
+  color: #cbd5e1 !important;
+}
+
+.swal-confirm-btn {
+  font-weight: 500 !important;
+  padding: 0.625rem 1.5rem !important;
+  border-radius: 0.5rem !important;
+}
+
+.swal-cancel-btn {
+  font-weight: 500 !important;
+  padding: 0.625rem 1.5rem !important;
+  border-radius: 0.5rem !important;
+}
+
+.swal2-icon {
+  border-color: currentColor !important;
+}
