@@ -19,9 +19,9 @@ if (config('projectplanner.route.enabled', true)) {
         Route::post('/import/pdf', [PdfController::class, 'importPDF'])->name('import.pdf');
         Route::post('/export/pdf', [PdfController::class, 'exportPDF'])->name('export.pdf');
 
-    // PDF Preview (Development)
-    Route::get('/pdf-preview', [PdfPreviewController::class, 'index'])->name('pdf.preview.index');
-    Route::post('/pdf-preview/render', [PdfPreviewController::class, 'preview'])->name('pdf.preview');
+        // PDF Preview (Development)
+        Route::get('/pdf-preview', [PdfPreviewController::class, 'index'])->name('pdf.preview.index');
+        Route::post('/pdf-preview/render', [PdfPreviewController::class, 'preview'])->name('pdf.preview');
 
         // Config endpoint (for frontend)
         Route::get('/config', [ProjectPlannerController::class, 'getConfig'])->name('config');

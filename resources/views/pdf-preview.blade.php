@@ -173,9 +173,25 @@
                         document.getElementById('status').textContent = 'No projects in storage';
                         return;
                     }
-                    // Use the first project (or you could add project selection UI)
-                    currentProjectData = allProjects[0];
-                    console.log('Using first project:', currentProjectData);
+                    // Prefer project id passed via URL (so preview shows the project the user clicked)
+                        const params = new URLSearchParams(window.location.search);
+                        const requestedId = params.get('project_id');
+
+                        if (requestedId) {
+                            const found = allProjects.find(p => p.id === requestedId);
+                            if (found) {
+                                currentProjectData = found;
+                                console.log('Using project from URL param:', requestedId, found);
+                            } else {
+                                // Fallback to first project if requested id not found
+                                currentProjectData = allProjects[0];
+                                console.warn('Project id from URL not found, falling back to first project:', requestedId);
+                            }
+                        } else {
+                            // Use the first project (or you could add project selection UI)
+                            currentProjectData = allProjects[0];
+                            console.log('Using first project:', currentProjectData);
+                        }
                 } else if (typeof allProjects === 'object') {
                     // Single project object
                     currentProjectData = allProjects;

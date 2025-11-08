@@ -792,7 +792,7 @@ Powered by Project Plan Generator
                 </button>
               ` : ''}
               ${exportPdfEnabled ? `
-                <button onclick="window.open('/project-planner/pdf-preview', '_blank')" class="btn btn-secondary btn-sm">
+                <button onclick="window.open('/project-planner/pdf-preview?project_id=${project.id}', '_blank')" class="btn btn-secondary btn-sm">
                   <i data-lucide="eye" class="w-4 h-4"></i>
                   Preview
                 </button>
