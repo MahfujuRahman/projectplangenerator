@@ -32,6 +32,11 @@ A lightweight Laravel package for project planning and tracking with **NO DATABA
 composer require smmahfujurrahman/projectplangenerator
 ```
 
+**Alternative (install from main branch):**
+```bash
+composer require smmahfujurrahman/projectplangenerator:dev-main
+```
+
 ### Step 2: Publish Assets & Configuration
 
 Publish all package files (config and assets) in one command:
